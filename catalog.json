@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "language": "Rust",
+  "repository": "WilBGit/rust-automation",
+  "duplicate_policy": "Reject duplicate ids, slugs, normalized titles, normalized purposes, script paths, and SHA-256 hashes.",
+  "entries": [
+    {
+      "id": "rust-20261212-001",
+      "slug": "audit-cargo-lock",
+      "title": "Audit Cargo.lock package metadata",
+      "purpose": "Read a bounded Cargo.lock file and report package counts, missing package metadata, and duplicate package names without network access or file changes",
+      "script": "scripts/audit-cargo-lock.rs",
+      "created_at": "2026-12-12",
+      "tags": [
+        "rust",
+        "cargo",
+        "dependencies",
+        "audit",
+        "diagnostics"
+      ],
+      "dedupe_key": "cargo-lock-package-metadata-audit",
+      "sha256": "6eda2172d5d7c1106cf639a7a026223be894be893b249eac27e63d8ed0eb6042"
+    }
+  ]
+}
