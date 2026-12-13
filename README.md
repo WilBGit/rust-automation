@@ -18,6 +18,13 @@ rustc scripts/audit-cargo-lock.rs -O -o /tmp/audit-cargo-lock
 /tmp/audit-cargo-lock --file ./Cargo.lock
 ```
 
+`find-sequence-gaps.rs` checks an inclusive range against one unsigned record ID per line, in any order. It reports the missing count and first 100 gaps, returning 1 for gaps or 2 for invalid input.
+
+```bash
+rustc scripts/find-sequence-gaps.rs -O -o find-sequence-gaps
+./find-sequence-gaps 1 5000 ids.txt
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
