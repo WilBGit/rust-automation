@@ -25,6 +25,13 @@ rustc scripts/find-sequence-gaps.rs -O -o find-sequence-gaps
 ./find-sequence-gaps 1 5000 ids.txt
 ```
 
+`calculate-ipv4-subnets.rs` calculates IPv4 network and host ranges from CIDR values, including `/31` and `/32`, without network access or file changes.
+
+```bash
+rustc scripts/calculate-ipv4-subnets.rs -O -o calculate-ipv4-subnets
+./calculate-ipv4-subnets 192.0.2.17/24 10.0.0.1/31
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
