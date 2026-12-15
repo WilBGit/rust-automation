@@ -32,6 +32,13 @@ rustc scripts/calculate-ipv4-subnets.rs -O -o calculate-ipv4-subnets
 ./calculate-ipv4-subnets 192.0.2.17/24 10.0.0.1/31
 ```
 
+`audit-systemd-service-hardening.rs` reviews common hardening directives in one systemd unit's `[Service]` section. It is a heuristic and does not inspect drop-ins or application requirements.
+
+```bash
+rustc scripts/audit-systemd-service-hardening.rs -O -o audit-systemd-service-hardening
+./audit-systemd-service-hardening --file ./example.service
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.

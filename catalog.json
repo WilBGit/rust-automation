@@ -47,6 +47,17 @@
       "tags": ["rust", "networking", "ipv4", "cidr", "subnetting"],
       "dedupe_key": "ipv4-cidr-range-calculator",
       "sha256": "cb8d034176fae8218d76b679927b156f936a43bbed238dc2e29aed08730e05d8"
+    },
+    {
+      "id": "rust-20261215-001",
+      "slug": "audit-systemd-service-hardening",
+      "title": "Audit systemd service hardening directives",
+      "purpose": "Review one systemd unit [Service] section for missing or weak privilege and filesystem isolation directives without modifying files or evaluating drop-ins",
+      "script": "scripts/audit-systemd-service-hardening.rs",
+      "created_at": "2026-12-15",
+      "tags": ["rust", "systemd", "linux", "security", "hardening"],
+      "dedupe_key": "systemd-service-hardening-audit",
+      "sha256": "6ad30eb66c3010c2d3b6db17d2dee81464466862518061eccf9e30eaaaa63031"
     }
   ]
 }
