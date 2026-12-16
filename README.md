@@ -39,6 +39,13 @@ rustc scripts/audit-systemd-service-hardening.rs -O -o audit-systemd-service-har
 ./audit-systemd-service-hardening --file ./example.service
 ```
 
+`forecast-storage-capacity.rs` fits a linear trend to timestamped storage samples and estimates days to capacity. It reads a local CSV only; the estimate is not a guarantee. The required header is `timestamp_unix_seconds,used_bytes,capacity_bytes`.
+
+```bash
+rustc scripts/forecast-storage-capacity.rs -D warnings -O -o forecast-storage-capacity
+./forecast-storage-capacity ./measurements.csv
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.

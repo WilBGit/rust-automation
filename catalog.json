@@ -58,6 +58,17 @@
       "tags": ["rust", "systemd", "linux", "security", "hardening"],
       "dedupe_key": "systemd-service-hardening-audit",
       "sha256": "6ad30eb66c3010c2d3b6db17d2dee81464466862518061eccf9e30eaaaa63031"
+    },
+    {
+      "id": "rust-20261216-001",
+      "slug": "forecast-storage-capacity",
+      "title": "Forecast time to storage capacity",
+      "purpose": "Fit a linear trend to bounded timestamped storage usage samples and estimate time to capacity without changing input files or accessing the network",
+      "script": "scripts/forecast-storage-capacity.rs",
+      "created_at": "2026-12-16",
+      "tags": ["rust", "storage", "capacity", "forecasting", "monitoring"],
+      "dedupe_key": "storage-capacity-linear-forecast",
+      "sha256": "afdd11f31e81e10a4519d9d66b294c1ad527b707ca1259130e7c51b27964e22c"
     }
   ]
 }
