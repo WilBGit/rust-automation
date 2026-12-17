@@ -46,6 +46,13 @@ rustc scripts/forecast-storage-capacity.rs -D warnings -O -o forecast-storage-ca
 ./forecast-storage-capacity ./measurements.csv
 ```
 
+`compare-directory-inventories.rs` compares two local directory trees by relative file paths and byte sizes. It skips symlinks, performs no writes, and reports at most 1,000 detail rows per difference category.
+
+```bash
+rustc scripts/compare-directory-inventories.rs -D warnings -O -o compare-directory-inventories
+./compare-directory-inventories ./source ./backup
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.

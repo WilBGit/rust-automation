@@ -69,6 +69,17 @@
       "tags": ["rust", "storage", "capacity", "forecasting", "monitoring"],
       "dedupe_key": "storage-capacity-linear-forecast",
       "sha256": "afdd11f31e81e10a4519d9d66b294c1ad527b707ca1259130e7c51b27964e22c"
+    },
+    {
+      "id": "rust-20261217-001",
+      "slug": "compare-directory-inventories",
+      "title": "Compare directory tree file inventories",
+      "purpose": "Compare two local directory trees by relative file paths and byte sizes and report paths present on one side or with different sizes without following symlinks, modifying files, or accessing the network",
+      "script": "scripts/compare-directory-inventories.rs",
+      "created_at": "2026-12-17",
+      "tags": ["rust", "files", "directories", "reconciliation", "comparison", "inventory"],
+      "dedupe_key": "directory-tree-inventory-comparison",
+      "sha256": "81676844efd2daba8a4a5f9bb1814f22f0271556509989b326d6f5a948805ce0"
     }
   ]
 }
