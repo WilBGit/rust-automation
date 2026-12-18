@@ -53,6 +53,13 @@ rustc scripts/compare-directory-inventories.rs -D warnings -O -o compare-directo
 ./compare-directory-inventories ./source ./backup
 ```
 
+`audit-fstab-mount-options.rs` checks a local Linux fstab file for malformed rows, duplicate mount points, and missing `nodev`, `nosuid`, or `noexec` recommendations on temporary mounts. It does not mount devices or edit the file.
+
+```bash
+rustc scripts/audit-fstab-mount-options.rs -D warnings -O -o audit-fstab-mount-options
+./audit-fstab-mount-options --file ./fstab
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.

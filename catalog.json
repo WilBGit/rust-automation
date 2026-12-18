@@ -80,6 +80,17 @@
       "tags": ["rust", "files", "directories", "reconciliation", "comparison", "inventory"],
       "dedupe_key": "directory-tree-inventory-comparison",
       "sha256": "81676844efd2daba8a4a5f9bb1814f22f0271556509989b326d6f5a948805ce0"
+    },
+    {
+      "id": "rust-20261218-001",
+      "slug": "audit-fstab-mount-options",
+      "title": "Audit fstab mount options",
+      "purpose": "Read a bounded Linux fstab file and report malformed entries, duplicate mount points, and recommended isolation options missing from temporary mounts without changing files or mounting devices",
+      "script": "scripts/audit-fstab-mount-options.rs",
+      "created_at": "2026-12-18",
+      "tags": ["rust", "linux", "fstab", "mounts", "security", "audit"],
+      "dedupe_key": "linux-fstab-mount-option-audit",
+      "sha256": "5d33d2d8ce53c033aae02e721d785050313778ff1ec5b90333494fb03f7978fa"
     }
   ]
 }
