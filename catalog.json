@@ -102,6 +102,17 @@
       "tags": ["rust", "systemd", "linux", "dependencies", "ordering", "audit"],
       "dedupe_key": "systemd-unit-dependency-audit",
       "sha256": "5cd40efd4e6407a585d1b94b2329a863bf299603b060337b7e30e00f9accb089"
+    },
+    {
+      "id": "rust-20261223-001",
+      "slug": "audit-cron-schedule",
+      "title": "Audit cron schedules",
+      "purpose": "Read a bounded user crontab and report malformed numeric schedules, duplicate jobs, and unescaped percent commands without executing or changing jobs",
+      "script": "scripts/audit-cron-schedule.rs",
+      "created_at": "2026-12-23",
+      "tags": ["rust", "cron", "scheduling", "linux", "audit"],
+      "dedupe_key": "user-crontab-schedule-audit",
+      "sha256": "a3735bf06cadf18775067100bf70c11d64dd0ad7b1f416427d17675b7d021de9"
     }
   ]
 }

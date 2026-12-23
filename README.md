@@ -67,6 +67,13 @@ rustc scripts/audit-systemd-unit-dependencies.rs -D warnings -O -o audit-systemd
 ./audit-systemd-unit-dependencies --directory ./units
 ```
 
+`audit-cron-schedule.rs` reviews a user crontab for malformed numeric schedules, duplicate jobs, and unescaped percent commands. It does not execute or modify jobs and does not interpret system crontab user fields.
+
+```bash
+rustc scripts/audit-cron-schedule.rs -D warnings -O -o audit-cron-schedule
+./audit-cron-schedule --file ./crontab
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
