@@ -60,6 +60,13 @@ rustc scripts/audit-fstab-mount-options.rs -D warnings -O -o audit-fstab-mount-o
 ./audit-fstab-mount-options --file ./fstab
 ```
 
+`audit-systemd-unit-dependencies.rs` reviews local unit files for duplicate dependency tokens, self references, and cycles among local `After=` and `Before=` declarations. It does not query or modify systemd state.
+
+```bash
+rustc scripts/audit-systemd-unit-dependencies.rs -D warnings -O -o audit-systemd-unit-dependencies
+./audit-systemd-unit-dependencies --directory ./units
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.

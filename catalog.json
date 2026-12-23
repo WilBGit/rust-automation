@@ -91,6 +91,17 @@
       "tags": ["rust", "linux", "fstab", "mounts", "security", "audit"],
       "dedupe_key": "linux-fstab-mount-option-audit",
       "sha256": "5d33d2d8ce53c033aae02e721d785050313778ff1ec5b90333494fb03f7978fa"
+    },
+    {
+      "id": "rust-20261222-001",
+      "slug": "audit-systemd-unit-dependencies",
+      "title": "Audit systemd unit dependency declarations",
+      "purpose": "Read local systemd unit files and report duplicate dependency tokens, self references, and local ordering cycles without modifying files or querying systemd",
+      "script": "scripts/audit-systemd-unit-dependencies.rs",
+      "created_at": "2026-12-22",
+      "tags": ["rust", "systemd", "linux", "dependencies", "ordering", "audit"],
+      "dedupe_key": "systemd-unit-dependency-audit",
+      "sha256": "5cd40efd4e6407a585d1b94b2329a863bf299603b060337b7e30e00f9accb089"
     }
   ]
 }
