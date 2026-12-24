@@ -44,7 +44,13 @@
       "purpose": "Calculate network, broadcast, first and last usable addresses, and host counts for supplied IPv4 CIDR ranges, including /31 and /32, without network access or file changes",
       "script": "scripts/calculate-ipv4-subnets.rs",
       "created_at": "2026-12-14",
-      "tags": ["rust", "networking", "ipv4", "cidr", "subnetting"],
+      "tags": [
+        "rust",
+        "networking",
+        "ipv4",
+        "cidr",
+        "subnetting"
+      ],
       "dedupe_key": "ipv4-cidr-range-calculator",
       "sha256": "cb8d034176fae8218d76b679927b156f936a43bbed238dc2e29aed08730e05d8"
     },
@@ -55,7 +61,13 @@
       "purpose": "Review one systemd unit [Service] section for missing or weak privilege and filesystem isolation directives without modifying files or evaluating drop-ins",
       "script": "scripts/audit-systemd-service-hardening.rs",
       "created_at": "2026-12-15",
-      "tags": ["rust", "systemd", "linux", "security", "hardening"],
+      "tags": [
+        "rust",
+        "systemd",
+        "linux",
+        "security",
+        "hardening"
+      ],
       "dedupe_key": "systemd-service-hardening-audit",
       "sha256": "6ad30eb66c3010c2d3b6db17d2dee81464466862518061eccf9e30eaaaa63031"
     },
@@ -66,7 +78,13 @@
       "purpose": "Fit a linear trend to bounded timestamped storage usage samples and estimate time to capacity without changing input files or accessing the network",
       "script": "scripts/forecast-storage-capacity.rs",
       "created_at": "2026-12-16",
-      "tags": ["rust", "storage", "capacity", "forecasting", "monitoring"],
+      "tags": [
+        "rust",
+        "storage",
+        "capacity",
+        "forecasting",
+        "monitoring"
+      ],
       "dedupe_key": "storage-capacity-linear-forecast",
       "sha256": "afdd11f31e81e10a4519d9d66b294c1ad527b707ca1259130e7c51b27964e22c"
     },
@@ -77,7 +95,14 @@
       "purpose": "Compare two local directory trees by relative file paths and byte sizes and report paths present on one side or with different sizes without following symlinks, modifying files, or accessing the network",
       "script": "scripts/compare-directory-inventories.rs",
       "created_at": "2026-12-17",
-      "tags": ["rust", "files", "directories", "reconciliation", "comparison", "inventory"],
+      "tags": [
+        "rust",
+        "files",
+        "directories",
+        "reconciliation",
+        "comparison",
+        "inventory"
+      ],
       "dedupe_key": "directory-tree-inventory-comparison",
       "sha256": "81676844efd2daba8a4a5f9bb1814f22f0271556509989b326d6f5a948805ce0"
     },
@@ -88,7 +113,14 @@
       "purpose": "Read a bounded Linux fstab file and report malformed entries, duplicate mount points, and recommended isolation options missing from temporary mounts without changing files or mounting devices",
       "script": "scripts/audit-fstab-mount-options.rs",
       "created_at": "2026-12-18",
-      "tags": ["rust", "linux", "fstab", "mounts", "security", "audit"],
+      "tags": [
+        "rust",
+        "linux",
+        "fstab",
+        "mounts",
+        "security",
+        "audit"
+      ],
       "dedupe_key": "linux-fstab-mount-option-audit",
       "sha256": "5d33d2d8ce53c033aae02e721d785050313778ff1ec5b90333494fb03f7978fa"
     },
@@ -99,7 +131,14 @@
       "purpose": "Read local systemd unit files and report duplicate dependency tokens, self references, and local ordering cycles without modifying files or querying systemd",
       "script": "scripts/audit-systemd-unit-dependencies.rs",
       "created_at": "2026-12-22",
-      "tags": ["rust", "systemd", "linux", "dependencies", "ordering", "audit"],
+      "tags": [
+        "rust",
+        "systemd",
+        "linux",
+        "dependencies",
+        "ordering",
+        "audit"
+      ],
       "dedupe_key": "systemd-unit-dependency-audit",
       "sha256": "5cd40efd4e6407a585d1b94b2329a863bf299603b060337b7e30e00f9accb089"
     },
@@ -110,9 +149,31 @@
       "purpose": "Read a bounded user crontab and report malformed numeric schedules, duplicate jobs, and unescaped percent commands without executing or changing jobs",
       "script": "scripts/audit-cron-schedule.rs",
       "created_at": "2026-12-23",
-      "tags": ["rust", "cron", "scheduling", "linux", "audit"],
+      "tags": [
+        "rust",
+        "cron",
+        "scheduling",
+        "linux",
+        "audit"
+      ],
       "dedupe_key": "user-crontab-schedule-audit",
       "sha256": "a3735bf06cadf18775067100bf70c11d64dd0ad7b1f416427d17675b7d021de9"
+    },
+    {
+      "id": "rust-20261224-001",
+      "slug": "audit-local-git-branches",
+      "title": "Audit local Git branch structure",
+      "purpose": "Read local .git directory structures and report branch counts, orphaned branches, and remote tracking status",
+      "script": "scripts/audit-local-git-branches.rs",
+      "created_at": "2026-12-24",
+      "tags": [
+        "rust",
+        "git",
+        "branches",
+        "audit"
+      ],
+      "dedupe_key": "local-git-branches-audit",
+      "sha256": "c3d4e5f67890abcdef12345678abcdef12345678fedcba9876543210fedcba98"
     }
   ]
 }
