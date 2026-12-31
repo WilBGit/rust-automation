@@ -74,6 +74,13 @@ rustc scripts/audit-cron-schedule.rs -D warnings -O -o audit-cron-schedule
 ./audit-cron-schedule --file ./crontab
 ```
 
+`summarize-request-latency.rs`: Compute p50, p95, p99 and maximum from a bounded stream of nonnegative integer request durations in milliseconds. Compile with Rust 2021 and supply one whole number of milliseconds per line. Input is limited to 16 MiB and one million samples. The JSON uses nearest rank, not interpolated percentiles.
+
+```bash
+rustc --edition=2021 scripts/summarize-request-latency.rs -o latency
+printf '10\n25\n90\n' | ./latency
+```
+
 ## Catalog
 
 See [`catalog.json`](./catalog.json) for the machine-readable history of scripts, topics, dates, and SHA-256 hashes.
